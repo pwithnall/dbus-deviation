@@ -92,8 +92,6 @@ setuptools.setup(
     exclude_package_data={'': ['.gitignore']},
     zip_safe=True,
     setup_requires=[
-        'setuptools_git >= 0.3',
-        'sphinx',
     ],
     install_requires=['lxml'],
     tests_require=[],
